@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+apikey*.json
+*.apikey
+proto_*.py
+build_notebook.py
