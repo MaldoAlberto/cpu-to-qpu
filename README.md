@@ -1,5 +1,7 @@
 # From CPU to QPU
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MaldoAlberto/cpu-to-qpu/blob/main/cpu_to_qpu.ipynb)
+
 **How a quantum computer fits into high-performance computing, measured on one workload.**
 
 The notebook [`cpu_to_qpu.ipynb`](cpu_to_qpu.ipynb) simulates the same quantum circuit with:
@@ -29,7 +31,7 @@ pip install -r requirements.txt
 jupyter notebook cpu_to_qpu.ipynb
 ```
 
-Or open it in Google Colab with a GPU runtime to see CUDA. No IBM Quantum account is needed: the QPU results are in [`qpu_results.json`](qpu_results.json).
+Or click **Open In Colab** above: nothing to install. For the GPU section, choose *Runtime > Change runtime type > T4 GPU* to see CUDA. Free Colab has 2 CPU cores, so the speed-ups differ from the M1 numbers in the notebook. No IBM Quantum account is needed: the QPU results are in [`qpu_results.json`](qpu_results.json).
 
 To repeat the hardware run (free IBM Quantum Open Plan, about 12 s of QPU time):
 
